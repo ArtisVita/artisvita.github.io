@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Artis Vita — Валерий</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" href="images/logo.png" type="image/png">
+</head>
+<body>
+
+    <header>
+        <div class="logo-container">
+            <img src="images/logo.png" alt="Artis Vita" class="logo">
+            <div>
+                <h1 class="logo">ARTIS VITA</h1>
+                <p class="subtitle">АВТОР ВСЕЛЕННОЙ ЗВЁЗДНОЕ НАСЛЕДИЕ</p>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+
+        <!-- Карточка "Обо мне" в стиле Династии Вейл -->
+        <section class="character-profile">
+
+            <div class="character-photo-placeholder">
+                <span class="placeholder-letter">A</span>
+            </div>
+
+            <div class="character-info">
+                <h2>Обо мне</h2>
+
+                <p>
+                    Днём я тальман в порту — считаю грузы, оформляю документы,
+                    работа с цифрами и бумагами. Вечером — строитель миров.
+                </p>
+
+                <p>
+                    Учусь на заочке в университете, а в свободное время создаю
+                    вселенную <strong>«Звёздное Наследие»</strong>. Вдохновился
+                    эпическим размахом Warhammer 40,000 — и захотел сделать
+                    что-то своё. Так родилась история о Доминионе Вечного Солнца,
+                    где человечество победило смерть и распространилось по
+                    галактике.
+                </p>
+
+                <p>
+                    Этот сайт — мой личный уголок. Здесь я делюсь тем, что создаю.
+                </p>
+            </div>
+
+        </section>
+
+        <!-- Большая кнопка "Моя вселенная" -->
+        <section class="universe-cta">
+            <a href="https://star-legacy.pages.dev" class="btn btn-large" target="_blank" rel="noopener">
+                Моя вселенная
+            </a>
+            <p class="universe-subtitle">Звёздное Наследие — Вселенная Доминиона Вечного Солнца</p>
+        </section>
+
+        <!-- Карточки-ссылки в стиле фракций -->
+        <section class="factions-grid">
+
+            <a href="https://vk.ru/artisvita" class="faction-card" target="_blank" rel="noopener">
+                <h3>ВКонтакте</h3>
+                <p>Моя страница в ВК</p>
+            </a>
+
+            <div class="faction-card">
+                <h3>Почта</h3>
+                <p><a href="#" id="mail-link" class="faction-link">…</a></p>
+            </div>
+
+            <a href="https://github.com/ArtisVita" class="faction-card" target="_blank" rel="noopener">
+                <h3>GitHub</h3>
+                <p>Мои проекты и код</p>
+            </a>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p class="footer-warning">16+ · Контент содержит сцены насилия и военные конфликты</p>
+        <p class="footer-legal">© 2026 Artis Vita. Все права защищены.</p>
+    </footer>
+
+    <!-- Обфускация email -->
+    <script>
+        (function () {
+            var user = 'pruha95', domain = 'bk', tld = 'ru';
+            var a = document.getElementById('mail-link');
+            a.href = 'mailto:' + user + '@' + domain + '.' + tld;
+            a.textContent = user + '@' + domain + '.' + tld;
+        })();
+    </script>
+
+</body>
+</html>
